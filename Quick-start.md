@@ -1,4 +1,4 @@
-# Getting started
+## Getting started
 
 First, you only need to include:
 
@@ -8,7 +8,7 @@ Then, make an instance of `cxxopts::Options`:
 
     cxxopts::Options options;
 
-# Adding options
+## Adding options
 
 You can then add options like so:
 
@@ -20,7 +20,7 @@ You can then add options like so:
 
 The options can be specified with a short option, which is a single character, or a long option, which is two or more characters, or both, separated by a comma; the short option must come first.
 
-# Parsing arguments
+## Parsing arguments
 
 To parse the command line arguments, simple write:
 
@@ -28,7 +28,7 @@ To parse the command line arguments, simple write:
 
 This will parse the arguments and modify `argc` and `argv`, removing all recognised arguments.
 
-# Getting values
+## Getting values
 
 To get the number of times that an option appeared on the command line, use:
 
