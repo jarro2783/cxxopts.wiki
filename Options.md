@@ -8,7 +8,7 @@ To add options to the parser, use the function `add_options` as in the following
 
 Where `"option"` describes the option, `"description"` is a description of the option for the help, and `value` is an object describing the type of the argument to the option.
 
-## Options
+## Syntax
 
 Options must have a long form, and may have a short form. To specify a command line option, the string `"option"` has the form:
 
@@ -19,6 +19,8 @@ where the `l,` is optional. This specifies an option whose long name is `long`, 
 ## Values
 
 The parameters to arguments can be parsed, rather than just being recognised as a string. In addition, multiple occurrences of an option can be pushed into a vector. To specify a type for a parameter, the function `cxxopts::value` is used, which takes a template parameter specifying the type of a parameter, and an optional reference to a variable, into which the parsed value will be stored.
+
+If the value type is omitted, it defaults to boolean, which takes no argument, and is used as a switch.
 
 For example, the following example adds an option `file`, with a short option `f`, which takes a string:
 
