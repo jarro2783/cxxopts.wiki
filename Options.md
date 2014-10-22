@@ -18,4 +18,4 @@ where the `l,` is optional. This specifies an option whose long name is `long`, 
 
 ## Values
 
-The parameters to arguments can be parsed, rather than just being recognised as a string. In addition, multiple occurrences of an option can be pushed into a vector.
+The parameters to arguments can be parsed, rather than just being recognised as a string. In addition, multiple occurrences of an option can be pushed into a vector. To specify a type for a parameter, the function `cxxopts::value` is used, which takes a template parameter specifying the type of a parameter, and an optional reference to a variable, into which the parsed value will be stored.
