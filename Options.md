@@ -19,3 +19,12 @@ where the `l,` is optional. This specifies an option whose long name is `long`, 
 ## Values
 
 The parameters to arguments can be parsed, rather than just being recognised as a string. In addition, multiple occurrences of an option can be pushed into a vector. To specify a type for a parameter, the function `cxxopts::value` is used, which takes a template parameter specifying the type of a parameter, and an optional reference to a variable, into which the parsed value will be stored.
+
+For example, the following example adds an option `file`, with a short option `f`, which takes a string:
+
+    options.add_options()("f,file", "File", cxxopts::value<std::string>());
+
+The next example adds an option `verbose`, with a short option `v`, and takes an integer which is parsed into a local variable:
+
+    int verbose = 0;
+    options.add_options()("v,verbose", "Verbosity", cxxopts::value(verbose));
