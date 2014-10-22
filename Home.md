@@ -4,3 +4,4 @@ It supports GNU style arguments, `--` for long options, and `-` for short option
 
 * [Quick start](Quick-start)
 * [Options](Options)
+* [Help](Printing-help)
