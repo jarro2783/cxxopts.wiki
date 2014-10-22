@@ -22,9 +22,17 @@ The parameters to arguments can be parsed, rather than just being recognised as 
 
 For example, the following example adds an option `file`, with a short option `f`, which takes a string:
 
-    options.add_options()("f,file", "File", cxxopts::value<std::string>());
+    options.add_options()
+      ("f,file", "File", cxxopts::value<std::string>());
 
 The next example adds an option `verbose`, with a short option `v`, and takes an integer which is parsed into a local variable:
 
     int verbose = 0;
-    options.add_options()("v,verbose", "Verbosity", cxxopts::value(verbose));
+    options.add_options()
+      ("v,verbose", "Verbosity", cxxopts::value(verbose));
+
+Options can be parsed into a vector, so that an option can appear multiple times on the command line. The following example adds the argument of each occurrence of `--input` to a vector:
+
+    std::vector<std::string> input;
+    options.add_options()
+      ("i,input", "Input", cxxopts::value(input));
