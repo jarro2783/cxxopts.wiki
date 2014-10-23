@@ -16,3 +16,5 @@ then the following adds options to the group "libraries":
 By default, `options.help()` only gives the help for the default group (""). To print help for other groups, give `help` a vector of strings in the order that you want the groups to be printed. The default group must be specified if it is required. For example, to print the help for "", "libraries", and "GTK", in that order:
 
     options.help({"", "libraries", "GTK"});
+
+Note that there are no special options generated for help groups, such as `--help-libraries` in this example. If you wish to have such options, you must provide them yourself. The choice was also made to not do anything special when the `--help` option is seen, so that the application can choose how to display the help.
