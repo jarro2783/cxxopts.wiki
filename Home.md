@@ -6,3 +6,4 @@ It supports GNU style arguments, `--` for long options, and `-` for short option
 * [Options](Options)
 * [Help](Printing-help)
 * [Option groups](Option-groups)
+* [Unicode support](Unicode-support)
