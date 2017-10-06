@@ -2,7 +2,7 @@ Options can be grouped, so that a subset of options can be printed in the help. 
 
 For example, if we have an object:
 
-    cxxopts::Options options;
+    cxxopts::Options options("MyProgram", "One line description of MyProgram");
 
 then the following adds options to the group "libraries":
 
