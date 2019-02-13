@@ -8,7 +8,7 @@ then the following adds options to the group "libraries":
 
     options.add_options("libraries")
       ("shared", "Shared libraries")
-      ("static", Static libraries")
+      ("static", "Static libraries")
     ;
 
 ## Printing help
