@@ -24,7 +24,7 @@ The options can be specified with a short option, which is a single character, o
 
 To parse the command line arguments, simple write:
 
-    options.parse(argc, argv);
+    auto result = options.parse(argc, argv);
 
 This will parse the arguments and modify `argc` and `argv`, removing all recognised arguments.
 
@@ -32,8 +32,8 @@ This will parse the arguments and modify `argc` and `argv`, removing all recogni
 
 To get the number of times that an option appeared on the command line, use:
 
-    options.count("option");
+    result.count("option");
 
 To retrieve the parsed value, it can be accessed with `operator[]`. The value returned is a generic value which must be converted to the type of the value stored. For example, for the option "file" above, whose value is a string, it must be converted to a string using:
 
-    options["file"].as<std::string>();
+    result["file"].as<std::string>();
