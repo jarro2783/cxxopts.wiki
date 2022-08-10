@@ -39,6 +39,10 @@ Options can be parsed into a vector, so that an option can appear multiple times
     options.add_options()
       ("i,input", "Input", cxxopts::value(input));
 
+### String Views
+
+Passing a `std::string_view` for a `cxxopts::value` is not supported. If it compiles, then the resulting value retrieved with `as` will probably refer to undefined memory.
+
 ## Default and implicit values
 
 An option can be declared with a default or an implicit value, or both.
